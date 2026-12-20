@@ -1,1 +1,2 @@
-# Makalah-Kriptografi-13523023
+# Proactive Shamir Secret Sharing
+This project is a Python implementation of Shamir's (t, n) secret sharing with two maintenance operations for organizational key management: share refresh, which replaces all shares while keeping the secret so that old shares become invalid, and share recovery, which lets other holders rebuild a lost share without revealing the secret. Feldman commitments are used to verify refreshed and recovered shares. The code includes tests for correctness and attack scenarios, and a benchmark of execution time across various (t, n). It runs as a single-process simulation without a network.
